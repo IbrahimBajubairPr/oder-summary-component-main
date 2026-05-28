@@ -1,0 +1,125 @@
+/* 
+### Primary
+
+- Blue 100: hsl(225, 100%, 94%)
+- Blue 700: hsl(245, 75%, 52%)
+
+### Neutral
+
+- Blue 50: hsl(225, 100%, 98%)
+- Gray 600: hsl(224, 23%, 55%)
+- Blue 950: hsl(223, 47%, 23%) */
+
+:root {
+    ---DarkBlue : hsl(245, 75%, 52%);
+    ---lightBlue : hsl(225, 100%, 94%);
+    ---grayColor : hsl(224, 23%, 55%);
+    ---bluecolor :hsl(225, 100%, 98%);
+    ---blue : hsl(223, 47%, 23%);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(---lightBlue);
+    background-image:url("images/pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: contain ;
+    min-height: 100vh;
+    width: 100%;
+    display: grid;
+    place-content: center;
+    font-family: "Montserrat", sans-serif;
+}
+main{
+    max-width: 375px;
+    border-radius: 10px;
+    background-color: var(---bluecolor);
+    margin: 20px;
+}
+main picture {
+    width: 100%;
+}
+main picture img {
+    width: 100%;
+    border-radius: 10px 10px 0 0 ;
+}
+.content {
+    padding: 20px 40px;
+    text-align: center;
+
+}
+.content .title h2 {
+    margin: 15px 0 20px 0;
+    color: var(---blue);
+}
+.content > p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(---grayColor);
+    margin-bottom:20px;
+    padding: 0 10px;
+    font-weight: 500;
+}
+.subscription-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:hsla(225, 100%, 94%, 0.364);
+    padding: 10px 15px; 
+    border-radius: 10px;
+}
+.annaul-plan {
+    display: flex;
+    align-items: center;
+    gap: 0 15px;
+}
+.annaul-plan img {
+    width: 35px;
+}
+.annaul-plan p {
+    font-size: 15px;
+  color: var(---grayColor);   
+}
+p span {
+    display: inline-block;
+    margin-bottom: 5px;
+    color: var(---blue);
+    font-size: 14px;
+    font-weight: 900;
+}
+.change-part a {
+    font-size: 12px;
+font-weight: 600;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding:  13px 0;
+    /* text-transform: capitalize; */
+    border: none;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-weight: 700;
+    background-color:transparent ;
+}
+.get-btn {
+    margin-top: 20px;
+    color: var(---lightBlue);
+    background-color: var(---DarkBlue);
+    box-shadow: 0 20px 30px -15px var(---DarkBlue);
+}
+button:hover,
+button:focus{
+    outline: 1px solid var(---DarkBlue);
+}
+@media (max-width: 750px){
+   body{
+    background-image:url("images/pattern-background-mobile.svg");
+    background-repeat: no-repeat;
+    background-size: contain ;
+   }
+}
